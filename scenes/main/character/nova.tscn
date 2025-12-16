@@ -1,0 +1,40 @@
+[gd_scene load_steps=7 format=3 uid="uid://bs2xk540a3o53"]
+
+[ext_resource type="Texture2D" uid="uid://jsxruahr2grf" path="res://assets/characters/nova/stand/player-stand-4.png" id="1_rvvxm"]
+[ext_resource type="Texture2D" uid="uid://cyywi8antefho" path="res://assets/characters/nova/stand/player-stand-1.png" id="1_tlo15"]
+[ext_resource type="Texture2D" uid="uid://b0vl5oxmdv2bg" path="res://assets/characters/nova/stand/player-stand-3.png" id="2_tlo15"]
+[ext_resource type="Texture2D" uid="uid://yusx4ylamuwh" path="res://assets/characters/nova/stand/player-stand-2.png" id="3_xniy3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2mnxm"]
+radius = 9.0
+height = 32.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7d7ng"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tlo15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xniy3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tlo15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_rvvxm")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Nova" type="CharacterBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 8)
+shape = SubResource("CapsuleShape2D_2mnxm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_7d7ng")
+frame_progress = 0.08013063
