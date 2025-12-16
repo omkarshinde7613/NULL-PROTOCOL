@@ -1,13 +1,26 @@
-[gd_scene load_steps=7 format=3 uid="uid://bs2xk540a3o53"]
+[gd_scene load_steps=24 format=3 uid="uid://bs2xk540a3o53"]
 
+[ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
 [ext_resource type="Texture2D" uid="uid://jsxruahr2grf" path="res://assets/characters/nova/stand/player-stand-4.png" id="1_rvvxm"]
 [ext_resource type="Texture2D" uid="uid://cyywi8antefho" path="res://assets/characters/nova/stand/player-stand-1.png" id="1_tlo15"]
 [ext_resource type="Texture2D" uid="uid://b0vl5oxmdv2bg" path="res://assets/characters/nova/stand/player-stand-3.png" id="2_tlo15"]
 [ext_resource type="Texture2D" uid="uid://yusx4ylamuwh" path="res://assets/characters/nova/stand/player-stand-2.png" id="3_xniy3"]
-
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2mnxm"]
-radius = 9.0
-height = 32.0
+[ext_resource type="Texture2D" uid="uid://cctdl0clgflfe" path="res://assets/characters/nova/run/player-run-1.png" id="5_cm7iw"]
+[ext_resource type="Texture2D" uid="uid://cyeon68hls8h7" path="res://assets/characters/nova/jump/player-jump-1.png" id="5_pcfvc"]
+[ext_resource type="Texture2D" uid="uid://giapmd765xxe" path="res://assets/characters/nova/jump/player-jump-2.png" id="6_cvlvw"]
+[ext_resource type="Texture2D" uid="uid://d02s2xoydqwtu" path="res://assets/characters/nova/run/player-run-2.png" id="6_kp8fc"]
+[ext_resource type="Texture2D" uid="uid://b60x88ns2ll6t" path="res://assets/characters/nova/jump/player-jump-3.png" id="7_4nqg0"]
+[ext_resource type="Texture2D" uid="uid://nahu8in0qfyg" path="res://assets/characters/nova/run/player-run-3.png" id="7_1648j"]
+[ext_resource type="Texture2D" uid="uid://dcqhwwedy1nit" path="res://assets/characters/nova/jump/player-jump-4.png" id="8_1kf6u"]
+[ext_resource type="Texture2D" uid="uid://b3u3kfnrrymqa" path="res://assets/characters/nova/run/player-run-4.png" id="8_mm08q"]
+[ext_resource type="Texture2D" uid="uid://cw015fk7v3rsx" path="res://assets/characters/nova/jump/player-jump-5.png" id="9_d0hos"]
+[ext_resource type="Texture2D" uid="uid://ccx3en1eoni57" path="res://assets/characters/nova/run/player-run-5.png" id="9_m61u5"]
+[ext_resource type="Texture2D" uid="uid://bsayrilus5f6e" path="res://assets/characters/nova/run/player-run-6.png" id="10_eky2u"]
+[ext_resource type="Texture2D" uid="uid://cpemnyjyprxrb" path="res://assets/characters/nova/run/player-run-7.png" id="11_06w5c"]
+[ext_resource type="Texture2D" uid="uid://h0th0wi0mx6u" path="res://assets/characters/nova/jump/player-jump-6.png" id="11_hmgo4"]
+[ext_resource type="Texture2D" uid="uid://dkue13jigm6c8" path="res://assets/characters/nova/run/player-run-8.png" id="12_pcfvc"]
+[ext_resource type="Texture2D" uid="uid://cdppcar20m2td" path="res://assets/characters/nova/run/player-run-9.png" id="13_cvlvw"]
+[ext_resource type="Texture2D" uid="uid://bnm0kij5lll2y" path="res://assets/characters/nova/run/player-run-10.png" id="14_4nqg0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7d7ng"]
 animations = [{
@@ -25,16 +38,111 @@ animations = [{
 "texture": ExtResource("1_rvvxm")
 }],
 "loop": true,
-"name": &"default",
+"name": &"idle",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}],
+"loop": false,
+"name": &"jump_double",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}],
+"loop": false,
+"name": &"jump_end",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_d0hos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4nqg0")
+}],
+"loop": false,
+"name": &"jump_loop",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_pcfvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cvlvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4nqg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1kf6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d0hos")
+}],
+"loop": false,
+"name": &"jump_start",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cm7iw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kp8fc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1648j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mm08q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m61u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_eky2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_06w5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pcfvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_cvlvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4nqg0")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2mnxm"]
+radius = 9.0
+height = 32.0
+
 [node name="Nova" type="CharacterBody2D"]
+script = ExtResource("1_cvlvw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_7d7ng")
+animation = &"jump_double"
+autoplay = "idle"
+centered = false
+offset = Vector2(-38, -40)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(2, 8)
 shape = SubResource("CapsuleShape2D_2mnxm")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_7d7ng")
-frame_progress = 0.08013063
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
