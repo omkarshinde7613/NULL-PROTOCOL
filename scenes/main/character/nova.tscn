@@ -1,7 +1,6 @@
 [gd_scene load_steps=24 format=3 uid="uid://bs2xk540a3o53"]
 
 [ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
-[ext_resource type="Texture2D" uid="uid://jsxruahr2grf" path="res://assets/characters/nova/stand/player-stand-4.png" id="1_rvvxm"]
 [ext_resource type="Texture2D" uid="uid://cyywi8antefho" path="res://assets/characters/nova/stand/player-stand-1.png" id="1_tlo15"]
 [ext_resource type="Texture2D" uid="uid://b0vl5oxmdv2bg" path="res://assets/characters/nova/stand/player-stand-3.png" id="2_tlo15"]
 [ext_resource type="Texture2D" uid="uid://yusx4ylamuwh" path="res://assets/characters/nova/stand/player-stand-2.png" id="3_xniy3"]
@@ -22,6 +21,9 @@
 [ext_resource type="Texture2D" uid="uid://cdppcar20m2td" path="res://assets/characters/nova/run/player-run-9.png" id="13_cvlvw"]
 [ext_resource type="Texture2D" uid="uid://bnm0kij5lll2y" path="res://assets/characters/nova/run/player-run-10.png" id="14_4nqg0"]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_06w5c"]
+load_path = "res://.godot/imported/player-stand-4.png-f23139bd0a7a8c4d902125a2be41b6a8.ctex"
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_7d7ng"]
 animations = [{
 "frames": [{
@@ -35,7 +37,7 @@ animations = [{
 "texture": ExtResource("2_tlo15")
 }, {
 "duration": 1.0,
-"texture": ExtResource("1_rvvxm")
+"texture": SubResource("CompressedTexture2D_06w5c")
 }],
 "loop": true,
 "name": &"idle",
@@ -136,7 +138,7 @@ script = ExtResource("1_cvlvw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_7d7ng")
-animation = &"jump_double"
+animation = &"idle"
 autoplay = "idle"
 centered = false
 offset = Vector2(-38, -40)
