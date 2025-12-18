@@ -1,0 +1,279 @@
+[gd_scene load_steps=40 format=3 uid="uid://bs2xk540a3o53"]
+
+[ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
+[ext_resource type="Texture2D" uid="uid://cyywi8antefho" path="res://assets/characters/nova/stand/player-stand-1.png" id="1_tlo15"]
+[ext_resource type="Texture2D" uid="uid://b0vl5oxmdv2bg" path="res://assets/characters/nova/stand/player-stand-3.png" id="2_tlo15"]
+[ext_resource type="Texture2D" uid="uid://yusx4ylamuwh" path="res://assets/characters/nova/stand/player-stand-2.png" id="3_xniy3"]
+[ext_resource type="Texture2D" uid="uid://cctdl0clgflfe" path="res://assets/characters/nova/run/player-run-1.png" id="5_cm7iw"]
+[ext_resource type="Texture2D" uid="uid://cyeon68hls8h7" path="res://assets/characters/nova/jump/player-jump-1.png" id="5_pcfvc"]
+[ext_resource type="Texture2D" uid="uid://giapmd765xxe" path="res://assets/characters/nova/jump/player-jump-2.png" id="6_cvlvw"]
+[ext_resource type="Texture2D" uid="uid://d02s2xoydqwtu" path="res://assets/characters/nova/run/player-run-2.png" id="6_kp8fc"]
+[ext_resource type="Texture2D" uid="uid://b60x88ns2ll6t" path="res://assets/characters/nova/jump/player-jump-3.png" id="7_4nqg0"]
+[ext_resource type="Texture2D" uid="uid://nahu8in0qfyg" path="res://assets/characters/nova/run/player-run-3.png" id="7_1648j"]
+[ext_resource type="Texture2D" uid="uid://dcqhwwedy1nit" path="res://assets/characters/nova/jump/player-jump-4.png" id="8_1kf6u"]
+[ext_resource type="Texture2D" uid="uid://b3u3kfnrrymqa" path="res://assets/characters/nova/run/player-run-4.png" id="8_mm08q"]
+[ext_resource type="Texture2D" uid="uid://cw015fk7v3rsx" path="res://assets/characters/nova/jump/player-jump-5.png" id="9_d0hos"]
+[ext_resource type="Texture2D" uid="uid://ccx3en1eoni57" path="res://assets/characters/nova/run/player-run-5.png" id="9_m61u5"]
+[ext_resource type="Texture2D" uid="uid://bsayrilus5f6e" path="res://assets/characters/nova/run/player-run-6.png" id="10_eky2u"]
+[ext_resource type="Texture2D" uid="uid://cpemnyjyprxrb" path="res://assets/characters/nova/run/player-run-7.png" id="11_06w5c"]
+[ext_resource type="Texture2D" uid="uid://h0th0wi0mx6u" path="res://assets/characters/nova/jump/player-jump-6.png" id="11_hmgo4"]
+[ext_resource type="Texture2D" uid="uid://dkue13jigm6c8" path="res://assets/characters/nova/run/player-run-8.png" id="12_pcfvc"]
+[ext_resource type="Texture2D" uid="uid://cdppcar20m2td" path="res://assets/characters/nova/run/player-run-9.png" id="13_cvlvw"]
+[ext_resource type="Texture2D" uid="uid://bnm0kij5lll2y" path="res://assets/characters/nova/run/player-run-10.png" id="14_4nqg0"]
+[ext_resource type="Texture2D" uid="uid://blgs8ggdw8psl" path="res://assets/characters/nova/stand/player-stand-4.png" id="21_pcfvc"]
+[ext_resource type="Script" uid="uid://drljrehgao2o7" path="res://scenes/main/character/character_state_machinne.gd" id="22_cvlvw"]
+[ext_resource type="Script" uid="uid://bue1hs8256aed" path="res://scenes/main/character/GroundState.gd" id="23_d0hos"]
+[ext_resource type="Script" uid="uid://8ehfuvi5bn2r" path="res://scenes/main/character/AirState.gd" id="24_plece"]
+[ext_resource type="Script" uid="uid://b87n88ruoe7ik" path="res://scenes/main/character/LandingState.gd" id="25_hmgo4"]
+[ext_resource type="Script" uid="uid://df5g65a3yflvk" path="res://scenes/main/character/state_debug_lable.gd" id="26_plece"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_06w5c"]
+load_path = "res://.godot/imported/player-stand-4.png-f23139bd0a7a8c4d902125a2be41b6a8.ctex"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7d7ng"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tlo15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xniy3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tlo15")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_06w5c")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}],
+"loop": false,
+"name": &"jump_double",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}],
+"loop": false,
+"name": &"jump_end",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_d0hos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hmgo4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4nqg0")
+}],
+"loop": false,
+"name": &"jump_loop",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_pcfvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cvlvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_4nqg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_1kf6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d0hos")
+}],
+"loop": false,
+"name": &"jump_start",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cm7iw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kp8fc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1648j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mm08q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m61u5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_eky2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_06w5c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pcfvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_cvlvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_4nqg0")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2mnxm"]
+radius = 9.0
+height = 32.0
+
+[sub_resource type="Animation" id="Animation_cvlvw"]
+resource_name = "idle"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_tlo15"), ExtResource("3_xniy3"), ExtResource("2_tlo15"), ExtResource("21_pcfvc")]
+}
+
+[sub_resource type="Animation" id="Animation_4nqg0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_tlo15")]
+}
+
+[sub_resource type="Animation" id="Animation_pcfvc"]
+resource_name = "run"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.08, 0.16, 0.24, 0.32, 0.4, 0.48, 0.56),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("5_cm7iw"), ExtResource("6_kp8fc"), ExtResource("7_1648j"), ExtResource("8_mm08q"), ExtResource("10_eky2u"), ExtResource("11_06w5c"), ExtResource("12_pcfvc"), ExtResource("14_4nqg0")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1kf6u"]
+_data = {
+&"RESET": SubResource("Animation_4nqg0"),
+&"idle": SubResource("Animation_cvlvw"),
+&"run": SubResource("Animation_pcfvc")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_pcfvc"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_cvlvw"]
+animation = &"run"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4nqg0"]
+animation = &"run"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_1kf6u"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_pcfvc")
+blend_point_0/pos = 0.0
+blend_point_1/node = SubResource("AnimationNodeAnimation_cvlvw")
+blend_point_1/pos = 1.0
+blend_point_2/node = SubResource("AnimationNodeAnimation_4nqg0")
+blend_point_2/pos = -1.0
+blend_mode = 1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pcfvc"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_plece"]
+states/move/node = SubResource("AnimationNodeBlendSpace1D_1kf6u")
+states/move/position = Vector2(440, 100)
+transitions = ["Start", "move", SubResource("AnimationNodeStateMachineTransition_pcfvc")]
+
+[node name="Nova" type="CharacterBody2D"]
+script = ExtResource("1_cvlvw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(-2, 0)
+sprite_frames = SubResource("SpriteFrames_7d7ng")
+animation = &"idle"
+autoplay = "idle"
+centered = false
+offset = Vector2(-38, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 8)
+shape = SubResource("CapsuleShape2D_2mnxm")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tlo15")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_1kf6u")
+}
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+tree_root = SubResource("AnimationNodeStateMachine_plece")
+anim_player = NodePath("../AnimationPlayer")
+parameters/move/blend_position = 0.024630547
+
+[node name="CharacterStateMachinne" type="Node" parent="." node_paths=PackedStringArray("character", "current_state")]
+script = ExtResource("22_cvlvw")
+character = NodePath("..")
+current_state = NodePath("Ground")
+
+[node name="Ground" type="Node" parent="CharacterStateMachinne" node_paths=PackedStringArray("air_state")]
+script = ExtResource("23_d0hos")
+air_state = NodePath("../Air")
+
+[node name="Air" type="Node" parent="CharacterStateMachinne" node_paths=PackedStringArray("ground_state")]
+script = ExtResource("24_plece")
+ground_state = NodePath("../Ground")
+
+[node name="Landing" type="Node" parent="CharacterStateMachinne"]
+script = ExtResource("25_hmgo4")
+can_move = false
+
+[node name="StateDebugLable" type="Label" parent="." node_paths=PackedStringArray("state_machine")]
+offset_left = -55.0
+offset_top = -42.0
+offset_right = 29.0
+offset_bottom = -19.0
+text = "State:"
+script = ExtResource("26_plece")
+state_machine = NodePath("../CharacterStateMachinne")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
