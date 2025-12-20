@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b0vl5oxmdv2bg"
-path="res://.godot/imported/player-stand-3.png-927cc9697dbe60a01ebbda8a6cde8a13.ctex"
+uid="uid://nyv21ck87rl2"
+path="res://.godot/imported/robot_idle.png-009b731a3b8812392090371392423c6c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/stand/player-stand-3.png"
-dest_files=["res://.godot/imported/player-stand-3.png-927cc9697dbe60a01ebbda8a6cde8a13.ctex"]
+source_file="res://assets/characters/nova/idle/robot_idle.png"
+dest_files=["res://.godot/imported/robot_idle.png-009b731a3b8812392090371392423c6c.ctex"]
 
 [params]
 

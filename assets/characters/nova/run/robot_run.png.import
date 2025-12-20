@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3u3kfnrrymqa"
-path="res://.godot/imported/player-run-4.png-8ad32a5311230afab543030e88b20c94.ctex"
+uid="uid://dro4r7qakndyq"
+path="res://.godot/imported/robot_run.png-edb47e5c56d8b791be453f5118bb80a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/run/player-run-4.png"
-dest_files=["res://.godot/imported/player-run-4.png-8ad32a5311230afab543030e88b20c94.ctex"]
+source_file="res://assets/characters/nova/run/robot_run.png"
+dest_files=["res://.godot/imported/robot_run.png-edb47e5c56d8b791be453f5118bb80a8.ctex"]
 
 [params]
 

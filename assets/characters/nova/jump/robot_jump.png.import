@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b60x88ns2ll6t"
-path="res://.godot/imported/player-jump-3.png-dac3e7dbc83104186dd950719dd387b2.ctex"
+uid="uid://2kkg0w6860fr"
+path="res://.godot/imported/robot_jump.png-e5faf31c03e81b3773c507c638862371.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/jump/player-jump-3.png"
-dest_files=["res://.godot/imported/player-jump-3.png-dac3e7dbc83104186dd950719dd387b2.ctex"]
+source_file="res://assets/characters/nova/jump/robot_jump.png"
+dest_files=["res://.godot/imported/robot_jump.png-e5faf31c03e81b3773c507c638862371.ctex"]
 
 [params]
 

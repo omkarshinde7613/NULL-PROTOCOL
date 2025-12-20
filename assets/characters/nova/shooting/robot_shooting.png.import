@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://blgs8ggdw8psl"
-path="res://.godot/imported/player-stand-4.png-f23139bd0a7a8c4d902125a2be41b6a8.ctex"
+uid="uid://mlia7e4qqu46"
+path="res://.godot/imported/robot_shooting.png-a8b49b4705f5d0f837be63b124d01629.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/stand/player-stand-4.png"
-dest_files=["res://.godot/imported/player-stand-4.png-f23139bd0a7a8c4d902125a2be41b6a8.ctex"]
+source_file="res://assets/characters/nova/shooting/robot_shooting.png"
+dest_files=["res://.godot/imported/robot_shooting.png-a8b49b4705f5d0f837be63b124d01629.ctex"]
 
 [params]
 

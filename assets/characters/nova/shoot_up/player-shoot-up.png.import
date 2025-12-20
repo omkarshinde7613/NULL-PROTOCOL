@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw015fk7v3rsx"
-path="res://.godot/imported/player-jump-5.png-4903fbcd41fc5fb758991f9c659dab4f.ctex"
+uid="uid://tjfpyueedj5v"
+path="res://.godot/imported/player-shoot-up.png-728454c36666ff6d0210d5cace1f7d20.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/jump/player-jump-5.png"
-dest_files=["res://.godot/imported/player-jump-5.png-4903fbcd41fc5fb758991f9c659dab4f.ctex"]
+source_file="res://assets/characters/nova/shoot_up/player-shoot-up.png"
+dest_files=["res://.godot/imported/player-shoot-up.png-728454c36666ff6d0210d5cace1f7d20.ctex"]
 
 [params]
 
