@@ -1,10 +1,11 @@
-[gd_scene load_steps=34 format=3 uid="uid://bs2xk540a3o53"]
+[gd_scene load_steps=37 format=3 uid="uid://bs2xk540a3o53"]
 
 [ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
 [ext_resource type="Texture2D" uid="uid://rple7j722wle" path="res://assets/characters/nova/idle/spr_StrikerIdle_strip.png" id="3_17tid"]
 [ext_resource type="Texture2D" uid="uid://d176fgpm0ifbr" path="res://assets/characters/nova/jump/spr_StrikerJump_strip.png" id="3_movil"]
 [ext_resource type="Texture2D" uid="uid://b14vweccajr6c" path="res://assets/characters/nova/run/spr_StrikerRun_strip.png" id="4_17tid"]
 [ext_resource type="Texture2D" uid="uid://b0lnjyiwdqsup" path="res://assets/characters/nova/bullet/Retro Impact Effect Pack 2 A.png" id="5_o17ac"]
+[ext_resource type="Texture2D" uid="uid://10dvv3cb5b7v" path="res://assets/characters/nova/shoot_with_effect/spr_StrikerSlash_stripWithEffect.png" id="6_movil"]
 [ext_resource type="Script" uid="uid://dutox4num0b7v" path="res://scenes/main/character/CharacterStateMachine.gd" id="7_17tid"]
 [ext_resource type="Script" uid="uid://chsx6626qhr46" path="res://scenes/main/character/StateDebugLable.gd" id="11_movil"]
 [ext_resource type="Script" uid="uid://bue1hs8256aed" path="res://scenes/main/character/GroundState.gd" id="23_d0hos"]
@@ -469,9 +470,105 @@ tracks/2/keys = {
 "values": [1]
 }
 
+[sub_resource type="Animation" id="Animation_kp8fc"]
+resource_name = "attack1"
+length = 0.4
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("6_movil")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [16]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_1648j"]
+resource_name = "attack2"
+length = 0.4
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("6_movil")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [16]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Sprite2D:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [4, 5, 6, 7]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ryjo2"]
 _data = {
 &"RESET": SubResource("Animation_fanbc"),
+&"attack1": SubResource("Animation_kp8fc"),
+&"attack2": SubResource("Animation_1648j"),
 &"double_jump": SubResource("Animation_o17ac"),
 &"idle": SubResource("Animation_7d7ng"),
 &"jump_end": SubResource("Animation_6748f"),

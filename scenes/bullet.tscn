@@ -1,3 +1,8 @@
-[gd_scene format=3 uid="uid://b7whwhjolgex4"]
+[gd_scene load_steps=2 format=3 uid="uid://b7whwhjolgex4"]
+
+[ext_resource type="Texture2D" uid="uid://b4ptelgrqw11r" path="res://assets/characters/nova/shooting/spr_StrikerSlash_stripOnlyEffect.png" id="1_mkf8s"]
 
 [node name="Bullet" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_mkf8s")
