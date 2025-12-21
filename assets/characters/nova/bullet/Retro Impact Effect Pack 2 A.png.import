@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dro4r7qakndyq"
-path="res://.godot/imported/robot_run.png-edb47e5c56d8b791be453f5118bb80a8.ctex"
+uid="uid://b0lnjyiwdqsup"
+path="res://.godot/imported/Retro Impact Effect Pack 2 A.png-545fbc2b03622c7311dcade31f70130d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/run/robot_run.png"
-dest_files=["res://.godot/imported/robot_run.png-edb47e5c56d8b791be453f5118bb80a8.ctex"]
+source_file="res://assets/characters/nova/bullet/Retro Impact Effect Pack 2 A.png"
+dest_files=["res://.godot/imported/Retro Impact Effect Pack 2 A.png-545fbc2b03622c7311dcade31f70130d.ctex"]
 
 [params]
 

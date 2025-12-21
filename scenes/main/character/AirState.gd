@@ -2,7 +2,7 @@ extends State
 class_name AirState
 
 @export var landing_state: State
-@export var double_jump_velocity: float = -100.0
+@export var double_jump_velocity: float = -150.0
 @export var double_jump_animation: String = "double_jump"
 @export var landing_animation : String = "landing"
 
