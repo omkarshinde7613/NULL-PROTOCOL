@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tjfpyueedj5v"
-path="res://.godot/imported/player-shoot-up.png-728454c36666ff6d0210d5cace1f7d20.ctex"
+uid="uid://10dvv3cb5b7v"
+path="res://.godot/imported/spr_StrikerSlash_stripWithEffect.png-79001749ff362794d760920e8072e7a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/characters/nova/shoot_up/player-shoot-up.png"
-dest_files=["res://.godot/imported/player-shoot-up.png-728454c36666ff6d0210d5cace1f7d20.ctex"]
+source_file="res://assets/characters/nova/shoot_with_effect/spr_StrikerSlash_stripWithEffect.png"
+dest_files=["res://.godot/imported/spr_StrikerSlash_stripWithEffect.png-79001749ff362794d760920e8072e7a6.ctex"]
 
 [params]
 

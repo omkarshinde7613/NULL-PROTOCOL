@@ -1,7 +1,8 @@
-[gd_scene load_steps=15 format=4 uid="uid://by5nl01eot2gi"]
+[gd_scene load_steps=16 format=4 uid="uid://by5nl01eot2gi"]
 
 [ext_resource type="PackedScene" uid="uid://bs2xk540a3o53" path="res://scenes/main/character/nova.tscn" id="2_iuonh"]
 [ext_resource type="Texture2D" uid="uid://cw4rkj085tyco" path="res://assets/background/far/Layer_0011_0.png" id="3_blune"]
+[ext_resource type="Script" uid="uid://bsh2i7nin87ux" path="res://scenes/main/camera2d.gd" id="3_th5th"]
 [ext_resource type="Texture2D" uid="uid://b2neo88k6srhn" path="res://assets/background/far/Layer_0010_1.png" id="4_th5th"]
 [ext_resource type="Texture2D" uid="uid://bpthypawrog6e" path="res://assets/background/far/Layer_0009_2.png" id="5_7smn1"]
 [ext_resource type="Texture2D" uid="uid://dsyfoyg8fsh3i" path="res://assets/background/mid/Layer_0004_Lights.png" id="6_raeie"]
@@ -162,9 +163,7 @@ remote_path = NodePath("../../Camera2D")
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(29, 92)
 process_callback = 0
-position_smoothing_enabled = true
-drag_horizontal_enabled = true
-drag_vertical_enabled = true
+script = ExtResource("3_th5th")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="."]
 
