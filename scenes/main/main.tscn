@@ -1,18 +1,21 @@
-[gd_scene load_steps=18 format=4 uid="uid://by5nl01eot2gi"]
+[gd_scene load_steps=21 format=4 uid="uid://by5nl01eot2gi"]
 
 [ext_resource type="PackedScene" uid="uid://bs2xk540a3o53" path="res://scenes/main/character/nova.tscn" id="2_iuonh"]
-[ext_resource type="Texture2D" uid="uid://cw4rkj085tyco" path="res://assets/background/far/Layer_0011_0.png" id="3_blune"]
+[ext_resource type="Texture2D" uid="uid://cy62elirxnjsp" path="res://assets/background/level1/1-sky_layer.png" id="2_nvumn"]
+[ext_resource type="Texture2D" uid="uid://c3c15528akgyj" path="res://assets/background/level1/2-backround.png" id="3_ou6is"]
 [ext_resource type="Script" uid="uid://bsh2i7nin87ux" path="res://scenes/main/camera2d.gd" id="3_th5th"]
-[ext_resource type="Texture2D" uid="uid://b2neo88k6srhn" path="res://assets/background/far/Layer_0010_1.png" id="4_th5th"]
-[ext_resource type="Texture2D" uid="uid://bpthypawrog6e" path="res://assets/background/far/Layer_0009_2.png" id="5_7smn1"]
-[ext_resource type="Texture2D" uid="uid://dsyfoyg8fsh3i" path="res://assets/background/mid/Layer_0004_Lights.png" id="6_raeie"]
-[ext_resource type="Texture2D" uid="uid://d37pilacer8ih" path="res://assets/background/near/Layer_0008_3.png" id="7_hxu8e"]
-[ext_resource type="Texture2D" uid="uid://q8dccroge3k5" path="res://assets/background/mid/Layer_0006_4.png" id="8_nvumn"]
-[ext_resource type="Texture2D" uid="uid://dv5llwwrl3ex4" path="res://assets/background/near/Layer_0007_Lights.png" id="9_ou6is"]
-[ext_resource type="Texture2D" uid="uid://bduicpbu4wuai" path="res://assets/background/mid/Layer_0003_6.png" id="10_necax"]
-[ext_resource type="Texture2D" uid="uid://cs2pnx5uf6rdn" path="res://assets/background/near/Layer_0002_7.png" id="11_r4lks"]
-[ext_resource type="Texture2D" uid="uid://cuxbn0cwjw1uv" path="res://assets/background/near/Layer_0001_8.png" id="12_pg34l"]
+[ext_resource type="Texture2D" uid="uid://c3sql3camcufb" path="res://assets/background/level1/3-backround.png" id="4_necax"]
+[ext_resource type="Texture2D" uid="uid://lrxd24kmeicq" path="res://assets/background/level1/4b-backround--traffic-lights.png" id="5_r4lks"]
+[ext_resource type="Texture2D" uid="uid://b1biuruwhk3g8" path="res://assets/background/level1/4backround-traffic-lights.png" id="6_pg34l"]
+[ext_resource type="Texture2D" uid="uid://boc0fcis0cltd" path="res://assets/background/level1/5-backround.png" id="7_m4h2d"]
+[ext_resource type="Texture2D" uid="uid://bw0vfyhfnflpy" path="res://assets/background/level1/6-backround-train.png" id="8_p8abn"]
+[ext_resource type="Texture2D" uid="uid://dcntufy386vn0" path="res://assets/background/level1/7-backround.png" id="9_s17dp"]
+[ext_resource type="Texture2D" uid="uid://ct05btemcxw27" path="res://assets/background/level1/8-backround.png" id="10_37hlw"]
+[ext_resource type="Texture2D" uid="uid://nskpgbwjya2r" path="res://assets/background/level1/9-middleground-tower.png" id="11_6llfj"]
+[ext_resource type="Texture2D" uid="uid://n2spbngou0j7" path="res://assets/background/level1/10-middleground-lights-tower.png" id="12_0bhws"]
+[ext_resource type="Texture2D" uid="uid://4ff2hf5bfdhq" path="res://assets/background/level1/11-middleground.png" id="13_62atk"]
 [ext_resource type="Script" uid="uid://dcxoyu12q31dd" path="res://scenes/main/DoorToNextLevel.gd" id="14_7smn1"]
+[ext_resource type="Texture2D" uid="uid://bt6d8f8h0fqxu" path="res://assets/background/level1/12-middleground.png" id="14_i7in8"]
 [ext_resource type="Texture2D" uid="uid://cpo1oxmkvl83" path="res://assets/tiles/tilesets.png" id="16_hxu8e"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hyk8p"]
@@ -145,9 +148,97 @@ size = Vector2(20, 330)
 
 [node name="Main" type="Node2D"]
 
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="far" type="ParallaxLayer" parent="ParallaxBackground"]
+texture_repeat = 2
+motion_scale = Vector2(0.15, 0.15)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/far"]
+texture_repeat = 2
+position = Vector2(231.49997, 15.5)
+texture = ExtResource("2_nvumn")
+region_rect = Rect2(0, 0, 1154, 684)
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/far"]
+texture_repeat = 2
+position = Vector2(232.99997, 45)
+texture = ExtResource("3_ou6is")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/far"]
+texture_repeat = 2
+position = Vector2(232.99997, 45)
+texture = ExtResource("4_necax")
+
+[node name="mid" type="ParallaxLayer" parent="ParallaxBackground"]
+texture_repeat = 2
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/mid"]
+visible = false
+texture_repeat = 2
+position = Vector2(228, 28)
+texture = ExtResource("5_r4lks")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/mid"]
+visible = false
+texture_repeat = 2
+position = Vector2(229, 27)
+texture = ExtResource("6_pg34l")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/mid"]
+texture_repeat = 2
+position = Vector2(230, 27)
+texture = ExtResource("7_m4h2d")
+
+[node name="Sprite2D4" type="Sprite2D" parent="ParallaxBackground/mid"]
+visible = false
+texture_repeat = 2
+position = Vector2(230, 27)
+texture = ExtResource("8_p8abn")
+
+[node name="Sprite2D5" type="Sprite2D" parent="ParallaxBackground/mid"]
+texture_repeat = 2
+position = Vector2(228, 27)
+texture = ExtResource("9_s17dp")
+
+[node name="Sprite2D6" type="Sprite2D" parent="ParallaxBackground/mid"]
+texture_repeat = 2
+position = Vector2(228, 27)
+texture = ExtResource("10_37hlw")
+
+[node name="Sprite2D7" type="Sprite2D" parent="ParallaxBackground/mid"]
+texture_repeat = 2
+position = Vector2(228, 28)
+texture = ExtResource("11_6llfj")
+
+[node name="near" type="ParallaxLayer" parent="ParallaxBackground"]
+texture_repeat = 2
+motion_scale = Vector2(0.37, 0.37)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/near"]
+visible = false
+texture_repeat = 2
+position = Vector2(880, 145)
+texture = ExtResource("12_0bhws")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/near"]
+texture_repeat = 2
+position = Vector2(226, 27)
+texture = ExtResource("13_62atk")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ParallaxBackground/near"]
+texture_repeat = 2
+position = Vector2(225, 14)
+texture = ExtResource("14_i7in8")
+
 [node name="TileMap" type="TileMap" parent="."]
 texture_filter = 1
 texture_repeat = 3
+position = Vector2(0, 74)
 tile_set = SubResource("TileSet_iuonh")
 format = 2
 
@@ -155,117 +246,38 @@ format = 2
 texture_filter = 1
 texture_repeat = 3
 use_parent_material = true
+position = Vector2(0, -62)
 tile_map_data = PackedByteArray("AAAAAAgAAAALAAcAAAABAAgAAAALAAcAAAACAAgAAAAKAAcAAAADAAgAAAAKAAcAAAAEAAgAAAALAAcAAAAFAAgAAAAKAAcAAAAGAAgAAAAKAAcAAAAJAAgAAAAKAAcAAAAKAAgAAAALAAcAAAAHAAgAAAALAAcAAAAIAAgAAAAKAAcAAAALAAgAAAAKAAcAAAAMAAgAAAALAAcAAAANAAgAAAALAAcAAAAOAAgAAAAKAAcAAAAPAAgAAAALAAcAAAAQAAgAAAALAAcAAAARAAgAAAAKAAcAAAASAAgAAAALAAcAAAATAAgAAAAKAAcAAAAUAAgAAAALAAcAAAAVAAgAAAAKAAcAAAAWAAgAAAALAAcAAAAXAAgAAAAKAAcAAAAYAAgAAAAKAAcAAAAZAAgAAAALAAcAAAAaAAgAAAALAAcAAAAbAAgAAAAKAAcAAAAcAAgAAAALAAcAAAD2/wgAAAALAAcAAAD3/wgAAAAKAAcAAAD4/wgAAAALAAcAAAD5/wgAAAAKAAcAAAD6/wgAAAALAAcAAAD7/wgAAAAKAAcAAAD8/wgAAAAKAAcAAAD9/wgAAAALAAcAAAD+/wgAAAALAAcAAAD//wgAAAAKAAcAAAD0/wgAAAALAAcAAAD1/wgAAAAKAAcAAADv/wgAAAAKAAcAAADw/wgAAAAKAAcAAADx/wgAAAALAAcAAADy/wgAAAALAAcAAADz/wgAAAAKAAcAAADv/wcAAAAKAAYAAADw/wcAAAALAAYAAADx/wcAAAAKAAYAAADy/wcAAAALAAYAAADz/wcAAAAKAAYAAAD0/wcAAAALAAYAAAD1/wcAAAAKAAYAAAD2/wcAAAALAAYAAAD3/wcAAAAKAAYAAAD4/wcAAAALAAYAAAD5/wcAAAAKAAYAAAD6/wcAAAALAAYAAAD7/wcAAAAKAAYAAAD8/wcAAAALAAYAAAD9/wcAAAAKAAYAAAD+/wcAAAALAAYAAAD//wcAAAAKAAYAAAAAAAcAAAALAAYAAAABAAcAAAAKAAYAAAACAAcAAAALAAYAAAADAAcAAAAKAAYAAAAEAAcAAAALAAYAAAAFAAcAAAAKAAYAAAAGAAcAAAALAAYAAAAHAAcAAAAKAAYAAAAIAAcAAAALAAYAAAAJAAcAAAAKAAYAAAAKAAcAAAALAAYAAAALAAcAAAAKAAYAAAAMAAcAAAALAAYAAAANAAcAAAAKAAYAAAAOAAcAAAALAAYAAAAPAAcAAAAKAAYAAAAQAAcAAAALAAYAAAARAAcAAAAKAAYAAAASAAcAAAALAAYAAAATAAcAAAAKAAYAAAAUAAcAAAALAAYAAAAVAAcAAAAKAAYAAAAWAAcAAAALAAYAAAAXAAcAAAAKAAYAAAAYAAcAAAALAAYAAAAZAAcAAAAKAAYAAAAaAAcAAAALAAYAAAAbAAcAAAAKAAYAAAAcAAcAAAALAAYAAAA=")
 tile_set = SubResource("TileSet_iuonh")
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
-
-[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+[node name="Ground2" type="TileMapLayer" parent="TileMap"]
+texture_filter = 1
 texture_repeat = 3
-motion_scale = Vector2(0.5, 0.5)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer"]
-texture_repeat = 1
-position = Vector2(11.999976, 53.00001)
-scale = Vector2(0.6185345, 0.47162673)
-texture = ExtResource("3_blune")
-
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2(0.7, 0.7)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer2"]
-position = Vector2(-83.5, 132.75)
-scale = Vector2(0.82004315, 0.66519547)
-texture = ExtResource("4_th5th")
-
-[node name="ParallaxLayer3" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2(0.7, 0.7)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
-position = Vector2(11.999992, -47.500015)
-scale = Vector2(0.61637926, 0.49306434)
-texture = ExtResource("5_7smn1")
-
-[node name="ParallaxLayer3light" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_mirroring = Vector2(0.57, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3light"]
-position = Vector2(11.999992, -31.000008)
-scale = Vector2(0.61637926, 0.53467846)
-texture = ExtResource("6_raeie")
-
-[node name="ParallaxLayer4" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer4"]
-position = Vector2(11.999992, -44.499996)
-scale = Vector2(0.61637926, 0.50063056)
-texture = ExtResource("7_hxu8e")
-
-[node name="ParallaxLayer5" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer5"]
-position = Vector2(11.999992, -44.50002)
-scale = Vector2(0.61637926, 0.5006305)
-texture = ExtResource("8_nvumn")
-
-[node name="ParallaxLayer6light" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer6light"]
-position = Vector2(11.999992, -31.000008)
-scale = Vector2(0.61637926, 0.53467846)
-texture = ExtResource("9_ou6is")
-
-[node name="ParallaxLayer7" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2(1.11, 1.11)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer7"]
-position = Vector2(11.999992, -43.00002)
-scale = Vector2(0.61637926, 0.50441366)
-texture = ExtResource("10_necax")
-
-[node name="ParallaxLayer8" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2(1.28, 1.28)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer8"]
-position = Vector2(11.999992, -31.000008)
-scale = Vector2(0.61637926, 0.53467846)
-texture = ExtResource("11_r4lks")
-
-[node name="ParallaxLayer9" type="ParallaxLayer" parent="ParallaxBackground"]
-motion_scale = Vector2(1.38, 1.38)
-motion_mirroring = Vector2(570, 0)
-
-[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer9"]
-position = Vector2(25, -61.500004)
-scale = Vector2(0.61637926, 0.53846157)
-texture = ExtResource("12_pg34l")
+use_parent_material = true
+position = Vector2(728, -62)
+tile_map_data = PackedByteArray("AAAAAAgAAAALAAcAAAABAAgAAAALAAcAAAACAAgAAAAKAAcAAAADAAgAAAAKAAcAAAAEAAgAAAALAAcAAAAFAAgAAAAKAAcAAAAGAAgAAAAKAAcAAAAJAAgAAAAKAAcAAAAKAAgAAAALAAcAAAAHAAgAAAALAAcAAAAIAAgAAAAKAAcAAAALAAgAAAAKAAcAAAAMAAgAAAALAAcAAAANAAgAAAALAAcAAAAOAAgAAAAKAAcAAAAPAAgAAAALAAcAAAAQAAgAAAALAAcAAAARAAgAAAAKAAcAAAASAAgAAAALAAcAAAATAAgAAAAKAAcAAAAUAAgAAAALAAcAAAAVAAgAAAAKAAcAAAAWAAgAAAALAAcAAAAXAAgAAAAKAAcAAAAYAAgAAAAKAAcAAAAZAAgAAAALAAcAAAAaAAgAAAALAAcAAAAbAAgAAAAKAAcAAAAcAAgAAAALAAcAAAD2/wgAAAALAAcAAAD3/wgAAAAKAAcAAAD4/wgAAAALAAcAAAD5/wgAAAAKAAcAAAD6/wgAAAALAAcAAAD7/wgAAAAKAAcAAAD8/wgAAAAKAAcAAAD9/wgAAAALAAcAAAD+/wgAAAALAAcAAAD//wgAAAAKAAcAAAD0/wgAAAALAAcAAAD1/wgAAAAKAAcAAADv/wgAAAAKAAcAAADw/wgAAAAKAAcAAADx/wgAAAALAAcAAADy/wgAAAALAAcAAADz/wgAAAAKAAcAAADv/wcAAAAKAAYAAADw/wcAAAALAAYAAADx/wcAAAAKAAYAAADy/wcAAAALAAYAAADz/wcAAAAKAAYAAAD0/wcAAAALAAYAAAD1/wcAAAAKAAYAAAD2/wcAAAALAAYAAAD3/wcAAAAKAAYAAAD4/wcAAAALAAYAAAD5/wcAAAAKAAYAAAD6/wcAAAALAAYAAAD7/wcAAAAKAAYAAAD8/wcAAAALAAYAAAD9/wcAAAAKAAYAAAD+/wcAAAALAAYAAAD//wcAAAAKAAYAAAAAAAcAAAALAAYAAAABAAcAAAAKAAYAAAACAAcAAAALAAYAAAADAAcAAAAKAAYAAAAEAAcAAAALAAYAAAAFAAcAAAAKAAYAAAAGAAcAAAALAAYAAAAHAAcAAAAKAAYAAAAIAAcAAAALAAYAAAAJAAcAAAAKAAYAAAAKAAcAAAALAAYAAAALAAcAAAAKAAYAAAAMAAcAAAALAAYAAAANAAcAAAAKAAYAAAAOAAcAAAALAAYAAAAPAAcAAAAKAAYAAAAQAAcAAAALAAYAAAARAAcAAAAKAAYAAAASAAcAAAALAAYAAAATAAcAAAAKAAYAAAAUAAcAAAALAAYAAAAVAAcAAAAKAAYAAAAWAAcAAAALAAYAAAAXAAcAAAAKAAYAAAAYAAcAAAALAAYAAAAZAAcAAAAKAAYAAAAaAAcAAAALAAYAAAAbAAcAAAAKAAYAAAAcAAcAAAALAAYAAAA=")
+tile_set = SubResource("TileSet_iuonh")
 
 [node name="Nova" parent="." instance=ExtResource("2_iuonh")]
 position = Vector2(29, 92)
 
 [node name="RemoteTransform2D" type="RemoteTransform2D" parent="Nova"]
-remote_path = NodePath("../Camera2D")
+remote_path = NodePath("../../Camera2D")
 
-[node name="Camera2D" type="Camera2D" parent="Nova"]
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(29, 92)
 process_callback = 0
-limit_left = 0
 limit_top = -1000
+limit_bottom = 150
 position_smoothing_enabled = true
+position_smoothing_speed = 7.0
 script = ExtResource("3_th5th")
 
 [node name="DoorToNextLevel" type="Area2D" parent="."]
 script = ExtResource("14_7smn1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DoorToNextLevel"]
-position = Vector2(455, 55)
+position = Vector2(934, -140)
 shape = SubResource("RectangleShape2D_raeie")
 debug_color = Color(0, 0.59281856, 0.7413964, 0.41960785)
 

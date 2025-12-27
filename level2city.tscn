@@ -29,11 +29,11 @@ texture = ExtResource("2_eg5ct")
 position = Vector2(157, 6)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
-position = Vector2(-62, 80)
+position = Vector2(-59.999992, 66)
 scale = Vector2(-0.40986285, 0.44443887)
 texture = ExtResource("3_eh14g")
 
 [node name="Sprite2D2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer3"]
-position = Vector2(148, 79.99999)
+position = Vector2(148, 65)
 scale = Vector2(-0.40986285, 0.44443887)
 texture = ExtResource("3_eh14g")
