@@ -27,6 +27,7 @@ func _physics_process(delta):
 	
 	if direction.x != 0 && state_machine.check_if_can_move():
 		velocity.x = direction.x * speed
+		move_and_slide()
 	else:
 		velocity.x = move_toward(velocity.x, 0, speed)
 
