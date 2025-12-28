@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var speed : float = 170.0
+@export var speed : float = 160.0
 
 @export var double_jump_velocity : float = -130
 
@@ -17,17 +17,14 @@ func _ready():
 	animation_tree.active = true
 
 func _physics_process(delta):
-	# Add the gravity.
 	if not is_on_floor():
 		velocity.y += gravity * delta
 
 	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
 	direction = Input.get_vector("left", "right", "up", "down")
 	
 	if direction.x != 0 && state_machine.check_if_can_move():
 		velocity.x = direction.x * speed
-		move_and_slide()
 	else:
 		velocity.x = move_toward(velocity.x, 0, speed)
 

@@ -272,17 +272,23 @@ remote_path = NodePath("../../Camera2D")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 process_callback = 0
-limit_top = -1000
-limit_bottom = 150
+limit_left = -9999962
+limit_top = -1001
+limit_right = 10000038
+limit_bottom = 149
 position_smoothing_enabled = true
-position_smoothing_speed = 7.0
 script = ExtResource("3_th5th")
 
 [node name="DoorToNextLevel" type="Area2D" parent="."]
 script = ExtResource("14_7smn1")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DoorToNextLevel"]
-position = Vector2(934, -140)
+position = Vector2(1081, -166)
+shape = SubResource("RectangleShape2D_raeie")
+debug_color = Color(0, 0.59281856, 0.7413964, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="DoorToNextLevel"]
+position = Vector2(1081, -166)
 shape = SubResource("RectangleShape2D_raeie")
 debug_color = Color(0, 0.59281856, 0.7413964, 0.41960785)
 
