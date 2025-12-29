@@ -13,8 +13,6 @@ func _ready():
 			states.append(child)
 			child.character = character
 			child.playback = animation_tree["parameters/playback"]
-		else:
-			push_warning(child.name + " is not a State")
 
 func _physics_process(delta):
 	if current_state.next_state != null:
@@ -29,7 +27,7 @@ func check_if_can_move() -> bool:
 	return current_state.can_move
 
 func switch_state(new_state: State):
-	if (current_state != null):
+	if current_state != null:
 		current_state.on_exit()
 		current_state.next_state = null
 

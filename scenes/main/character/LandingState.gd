@@ -1,5 +1,4 @@
 extends State
-
 class_name LandingState
 
 @export var landing_animation_name : String = "jump_end"
