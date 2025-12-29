@@ -2,11 +2,14 @@ extends State
 class_name AirState
 
 @export var landing_state: State
-@export var double_jump_velocity: float = -165.0
-@export var double_jump_animation: String = "double_jump"
-@export var landing_animation : String = "landing"
+@export var attack_state: State
+@export var double_jump_velocity := -165.0
+@export var double_jump_animation := "double_jump"
 
 var has_double_jumped := false
+
+func on_enter():
+	has_double_jumped = false
 
 func state_process(delta):
 	if character.is_on_floor():
@@ -14,14 +17,9 @@ func state_process(delta):
 
 func state_input(event: InputEvent):
 	if event.is_action_pressed("jump") and not has_double_jumped:
-		double_jump()
+		character.velocity.y = double_jump_velocity
+		playback.travel(double_jump_animation)
+		has_double_jumped = true
 
-func double_jump():
-	character.velocity.y = double_jump_velocity
-	playback.travel(double_jump_animation)
-	has_double_jumped = true
-
-func on_exit():
-	if next_state == landing_state:
-		playback.travel(landing_animation)
-		has_double_jumped = false
+	if event.is_action_pressed("attack"):
+		next_state = attack_state

@@ -1,4 +1,4 @@
-[gd_scene load_steps=52 format=3 uid="uid://bs2xk540a3o53"]
+[gd_scene load_steps=47 format=3 uid="uid://bs2xk540a3o53"]
 
 [ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
 [ext_resource type="Texture2D" uid="uid://rple7j722wle" path="res://assets/characters/nova/idle/spr_StrikerIdle_strip.png" id="3_17tid"]
@@ -531,21 +531,11 @@ advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pcfvc"]
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_cvlvw"]
-
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4nqg0"]
-
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1kf6u"]
-
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_d0hos"]
-
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_plece"]
-
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_rlwyg"]
 states/attack1/node = SubResource("AnimationNodeAnimation_o17ac")
-states/attack1/position = Vector2(502, 197.88171)
+states/attack1/position = Vector2(336, 184.88171)
 states/attack2/node = SubResource("AnimationNodeAnimation_kp8fc")
-states/attack2/position = Vector2(706, 174.88171)
+states/attack2/position = Vector2(713, 190.88171)
 states/double_jump/node = SubResource("AnimationNodeAnimation_movil")
 states/double_jump/position = Vector2(713, -18.399185)
 states/jump_end/node = SubResource("AnimationNodeAnimation_6748f")
@@ -554,7 +544,7 @@ states/jump_start/node = SubResource("AnimationNodeAnimation_cm7iw")
 states/jump_start/position = Vector2(336, -18.399185)
 states/move/node = SubResource("AnimationNodeBlendSpace1D_rlwyg")
 states/move/position = Vector2(336, 100)
-transitions = ["Start", "move", SubResource("AnimationNodeStateMachineTransition_rlwyg"), "move", "jump_start", SubResource("AnimationNodeStateMachineTransition_kp8fc"), "jump_start", "jump_end", SubResource("AnimationNodeStateMachineTransition_o17ac"), "jump_end", "move", SubResource("AnimationNodeStateMachineTransition_cm7iw"), "jump_start", "double_jump", SubResource("AnimationNodeStateMachineTransition_1648j"), "double_jump", "jump_end", SubResource("AnimationNodeStateMachineTransition_mm08q"), "move", "attack1", SubResource("AnimationNodeStateMachineTransition_m61u5"), "attack1", "move", SubResource("AnimationNodeStateMachineTransition_eky2u"), "attack1", "attack2", SubResource("AnimationNodeStateMachineTransition_06w5c"), "attack2", "move", SubResource("AnimationNodeStateMachineTransition_pcfvc"), "jump_start", "attack1", SubResource("AnimationNodeStateMachineTransition_cvlvw"), "jump_end", "attack1", SubResource("AnimationNodeStateMachineTransition_4nqg0"), "double_jump", "attack1", SubResource("AnimationNodeStateMachineTransition_1kf6u"), "attack1", "jump_end", SubResource("AnimationNodeStateMachineTransition_d0hos"), "attack2", "jump_end", SubResource("AnimationNodeStateMachineTransition_plece")]
+transitions = ["Start", "move", SubResource("AnimationNodeStateMachineTransition_rlwyg"), "move", "jump_start", SubResource("AnimationNodeStateMachineTransition_kp8fc"), "jump_start", "jump_end", SubResource("AnimationNodeStateMachineTransition_o17ac"), "jump_end", "move", SubResource("AnimationNodeStateMachineTransition_cm7iw"), "jump_start", "double_jump", SubResource("AnimationNodeStateMachineTransition_1648j"), "double_jump", "jump_end", SubResource("AnimationNodeStateMachineTransition_mm08q"), "move", "attack1", SubResource("AnimationNodeStateMachineTransition_m61u5"), "attack1", "move", SubResource("AnimationNodeStateMachineTransition_eky2u"), "attack1", "attack2", SubResource("AnimationNodeStateMachineTransition_06w5c"), "attack2", "move", SubResource("AnimationNodeStateMachineTransition_pcfvc")]
 graph_offset = Vector2(0, -62.699444)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cm7iw"]
@@ -624,6 +614,5 @@ position = Vector2(26, 2)
 shape = SubResource("RectangleShape2D_cm7iw")
 
 [connection signal="animation_finished" from="AnimationTree" to="CharacterStateMachine/Landing" method="_on_animation_tree_animation_finished"]
-[connection signal="animation_finished" from="AnimationTree" to="CharacterStateMachine/Attack" method="_on_animation_tree_animation_finished"]
 [connection signal="animation_player_changed" from="AnimationTree" to="CharacterStateMachine/Landing" method="_on_animation_tree_animation_player_changed"]
 [connection signal="body_entered" from="Sword" to="Sword" method="_on_body_entered"]
