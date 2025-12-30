@@ -38,3 +38,8 @@ func switch_states(new_state : State):
 	
 	current_state = new_state
 	current_state.on_enter()
+	
+func _input(event : InputEvent):
+	# Check if current_state exists and has the function before calling it
+	if current_state and current_state.has_method("state_input"):
+		current_state.state_input(event)

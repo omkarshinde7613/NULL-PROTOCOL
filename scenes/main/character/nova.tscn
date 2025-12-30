@@ -1,4 +1,4 @@
-[gd_scene load_steps=47 format=3 uid="uid://bs2xk540a3o53"]
+[gd_scene load_steps=46 format=3 uid="uid://bs2xk540a3o53"]
 
 [ext_resource type="Script" uid="uid://cj6ve6lg2lbb3" path="res://scenes/main/character/nova.gd" id="1_cvlvw"]
 [ext_resource type="Texture2D" uid="uid://rple7j722wle" path="res://assets/characters/nova/idle/spr_StrikerIdle_strip.png" id="3_17tid"]
@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://10dvv3cb5b7v" path="res://assets/characters/nova/shoot_with_effect/spr_StrikerSlash_stripWithEffect.png" id="6_movil"]
 [ext_resource type="Script" uid="uid://dutox4num0b7v" path="res://scenes/main/character/CharacterStateMachine.gd" id="7_17tid"]
 [ext_resource type="Script" uid="uid://b08upqrsu2arc" path="res://scenes/main/character/attack.gd" id="11_6748f"]
-[ext_resource type="Script" uid="uid://chsx6626qhr46" path="res://scenes/main/character/StateDebugLable.gd" id="11_movil"]
 [ext_resource type="Script" uid="uid://bq7comjjwqv3n" path="res://scenes/main/character/Sword.gd" id="13_o17ac"]
 [ext_resource type="Script" uid="uid://bue1hs8256aed" path="res://scenes/main/character/GroundState.gd" id="23_d0hos"]
 [ext_resource type="Script" uid="uid://dbntndvke2niw" path="res://scenes/main/character/AirState.gd" id="24_plece"]
@@ -528,6 +527,7 @@ advance_mode = 2
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_eky2u"]
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_06w5c"]
+switch_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pcfvc"]
 
@@ -545,7 +545,7 @@ states/jump_start/position = Vector2(336, -18.399185)
 states/move/node = SubResource("AnimationNodeBlendSpace1D_rlwyg")
 states/move/position = Vector2(336, 100)
 transitions = ["Start", "move", SubResource("AnimationNodeStateMachineTransition_rlwyg"), "move", "jump_start", SubResource("AnimationNodeStateMachineTransition_kp8fc"), "jump_start", "jump_end", SubResource("AnimationNodeStateMachineTransition_o17ac"), "jump_end", "move", SubResource("AnimationNodeStateMachineTransition_cm7iw"), "jump_start", "double_jump", SubResource("AnimationNodeStateMachineTransition_1648j"), "double_jump", "jump_end", SubResource("AnimationNodeStateMachineTransition_mm08q"), "move", "attack1", SubResource("AnimationNodeStateMachineTransition_m61u5"), "attack1", "move", SubResource("AnimationNodeStateMachineTransition_eky2u"), "attack1", "attack2", SubResource("AnimationNodeStateMachineTransition_06w5c"), "attack2", "move", SubResource("AnimationNodeStateMachineTransition_pcfvc")]
-graph_offset = Vector2(0, -62.699444)
+graph_offset = Vector2(0, 40.44075)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cm7iw"]
 size = Vector2(20, 37)
@@ -579,30 +579,22 @@ current_state = NodePath("Ground")
 script = ExtResource("23_d0hos")
 air_state = NodePath("../Air")
 
-[node name="Air" type="Node2D" parent="CharacterStateMachine" node_paths=PackedStringArray("ground_state", "landing_state")]
+[node name="Air" type="Node2D" parent="CharacterStateMachine" node_paths=PackedStringArray("landing_state")]
 script = ExtResource("24_plece")
-ground_state = NodePath("../Ground")
 landing_state = NodePath("../Landing")
 
 [node name="Landing" type="Node2D" parent="CharacterStateMachine" node_paths=PackedStringArray("ground_state")]
 script = ExtResource("25_hmgo4")
 ground_state = NodePath("../Ground")
 
-[node name="Attack" type="Node" parent="CharacterStateMachine"]
+[node name="Attack" type="Node" parent="CharacterStateMachine" node_paths=PackedStringArray("ground_state")]
 script = ExtResource("11_6748f")
+ground_state = NodePath("../Ground")
 metadata/_custom_type_script = "uid://crn8ekrrwjs8d"
 
 [node name="Timer" type="Timer" parent="CharacterStateMachine/Attack"]
 wait_time = 0.4
 one_shot = true
-
-[node name="StateDebugLable" type="Label" parent="."]
-offset_left = -16.0
-offset_top = -43.0
-offset_right = 118.0
-offset_bottom = -20.0
-text = "state : "
-script = ExtResource("11_movil")
 
 [node name="Sword" type="Area2D" parent="."]
 monitorable = false
@@ -613,5 +605,6 @@ position = Vector2(26, 2)
 shape = SubResource("RectangleShape2D_cm7iw")
 
 [connection signal="animation_finished" from="AnimationTree" to="CharacterStateMachine/Landing" method="_on_animation_tree_animation_finished"]
+[connection signal="animation_finished" from="AnimationTree" to="CharacterStateMachine/Attack" method="_on_animation_tree_animation_finished"]
 [connection signal="animation_player_changed" from="AnimationTree" to="CharacterStateMachine/Landing" method="_on_animation_tree_animation_player_changed"]
 [connection signal="body_entered" from="Sword" to="Sword" method="_on_body_entered"]
